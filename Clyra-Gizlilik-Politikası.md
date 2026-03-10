@@ -1,5 +1,3 @@
-# Clyra Gizlilik Politikası
-
 Bu gizlilik politikası, **Clyra** Discord botunun kullanıcı bilgilerini nasıl topladığını, kullandığını ve koruduğunu açıklar. Clyra'yı sunucunuza ekleyerek veya kullanarak bu politikayı kabul etmiş olursunuz.
 
 ## 1. Toplanan Veriler
